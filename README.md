@@ -61,11 +61,11 @@ A justificativa de cada escolha está em [`docs/decisoes.md`](docs/decisoes.md).
 
 - [x] `[P4-ETAPA-01]` Proposta do problema
 - [x] `[P4-ETAPA-02]` Contrato semântico e testes
-- [ ] `[P4-ETAPA-03]` Implementação imperativa (C)
-- [ ] `[P4-ETAPA-04]` Implementação orientada a objetos (Java)
-- [ ] `[P4-ETAPA-05]` Implementação funcional (Haskell)
-- [ ] `[P4-ETAPA-06]` Implementação lógica (Prolog)
-- [ ] `[P4-ETAPA-07]` Comparação final entre paradigmas
+- [x] `[P4-ETAPA-03]` Implementação imperativa (C)
+- [x] `[P4-ETAPA-04]` Implementação orientada a objetos (Java)
+- [x] `[P4-ETAPA-05]` Implementação funcional (Haskell)
+- [x] `[P4-ETAPA-06]` Implementação lógica (Prolog)
+- [x] `[P4-ETAPA-07]` Comparação final entre paradigmas
 
 ## Como Executar
 
